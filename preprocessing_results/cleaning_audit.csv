@@ -1,0 +1,21 @@
+,Before cleaning,After cleaning,Newly invalid
+Hours_Studied,1,1,0
+Attendance,1,2,1
+Sleep_Hours,0,0,0
+Previous_Scores,0,0,0
+Tutoring_Sessions,1,1,0
+Physical_Activity,3,3,0
+Parental_Involvement,1,1,0
+Access_to_Resources,2,2,0
+Motivation_Level,1,1,0
+Family_Income,1,1,0
+Teacher_Quality,69,69,0
+Peer_Influence,1,1,0
+Parental_Education_Level,82,82,0
+Distance_from_Home,57,57,0
+Extracurricular_Activities,1,1,0
+Internet_Access,1,1,0
+School_Type,2,2,0
+Learning_Disabilities,0,0,0
+Gender,1,1,0
+Commute_Mode,0,0,0

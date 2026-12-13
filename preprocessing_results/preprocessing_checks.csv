@@ -1,0 +1,10 @@
+Scaling,Weak features dropped,Imputation,New features,Train rows,Validation rows,Features,Passed
+none,False,mean,False,4490,1123,23,True
+none,True,mean,False,4490,1123,20,True
+none,True,median,True,4490,1123,22,True
+standard,False,mean,False,4490,1123,23,True
+standard,True,mean,False,4490,1123,20,True
+standard,True,median,True,4490,1123,22,True
+minmax,False,mean,False,4490,1123,23,True
+minmax,True,mean,False,4490,1123,20,True
+minmax,True,median,True,4490,1123,22,True
