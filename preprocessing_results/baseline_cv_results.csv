@@ -1,0 +1,5 @@
+Model,CV_Accuracy,Acc_Std,CV_Macro_F1,F1_Std
+Dummy (most_frequent),0.534,0.0,0.232,0.0
+"LogReg (flags=False, cw=None)",0.963,0.009,0.961,0.009
+"LogReg (flags=True, cw=None)",0.964,0.008,0.962,0.008
+"LogReg (flags=False, cw=balanced)",0.944,0.007,0.943,0.007
